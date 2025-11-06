@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Dark/Light Mode</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+        <div class="sun-moon-wrapper">
+            <div class="sun"></div>
+            <div class="moon"></div>
+        </div>
+    </button>
+
+    <div class="container">
+        <header>
+            <h1>Animated Theme Toggle</h1>
+            <p>Klik tombol di pojok kanan atas untuk melihat animasi pergantian tema.</p>
+        </header>
+        <div class="card">
+            <h2>Konten Interaktif</h2>
+            <p>Elemen-elemen ini akan langsung berubah tema. Coba ketik sesuatu di form di bawah ini.</p>
+            
+            <div class="form-group">
+                <label for="name">Nama</label>
+                <input type="text" id="name" placeholder="Ketik nama Anda...">
+            </div>
+
+            <div class="toggle-group">
+                <span>Notifikasi</span>
+                <label class="switch">
+                    <input type="checkbox">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
